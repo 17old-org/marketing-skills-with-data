@@ -56,7 +56,7 @@ Example prompts and a guide for each skill are on the [BizPeel Skills docs](http
 
 ## Get started
 
-You need a [BizPeel plan](https://bizpeel.com/pricing) and an agent that supports Agent Skills and remote MCP servers, such as Claude Code, Codex or Cursor.
+You need a BizPeel account with some balance (running the skills needs no plan: see [Billing & limits](https://bizpeel.com/docs/billing)) and an agent that supports Agent Skills and remote MCP servers, such as Claude Code, Codex or Cursor.
 
 1. **Install the skills.** All nine at once:
 

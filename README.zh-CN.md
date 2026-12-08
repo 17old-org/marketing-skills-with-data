@@ -56,7 +56,7 @@
 
 ## 开始使用
 
-你需要 [BizPeel 套餐](https://bizpeel.com/zh/pricing)，以及支持 Agent Skills 和远程 MCP 服务的 Agent，比如 Claude Code、Codex、Cursor。
+你需要一个有余额的 BizPeel 账号（跑 Skill 不用订阅，见[计费与限额](https://bizpeel.com/zh/docs/billing)），以及支持 Agent Skills 和远程 MCP 服务的 Agent，比如 Claude Code、Codex、Cursor。
 
 1. **安装 Skill。** 一次装全部 9 个：
 
