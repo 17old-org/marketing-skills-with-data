@@ -2,7 +2,7 @@
 name: bizpeel-customer-research
 description: Find out what customers really think, struggle with and say, in their own words, from research the user already has (interviews, surveys, support tickets, reviews) or from public reviews and community threads gathered with BizPeel data (Reddit, Hacker News, G2, Capterra, Trustpilot, app stores, YouTube, X). Use when the user wants voice-of-customer research, wants to know what users complain about, love or switch from, asks what customer quotes or feedback really mean and what is safe to conclude, wants evidence-based personas or a jobs-to-be-done map, or wants to plan interviews and surveys, as well as 用户原话挖掘, 用户痛点, 用户评价 and 用户研究. Research only; writing copy from it is a separate job.
 metadata:
-  version: 1.0.4
+  version: 1.0.5
   bizpeel-capabilities: reddit-search, reddit-comments, hackernews-search, hackernews-comments, g2-reviews, capterra-reviews, trustpilot-reviews, app-store-reviews, google-play-reviews, youtube-search, youtube-comments, x-search, x-replies, google-serp
 ---
 

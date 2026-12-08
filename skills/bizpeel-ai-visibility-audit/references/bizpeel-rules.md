@@ -15,7 +15,7 @@ Call `get_account` every time a skill starts. BizPeel is connected only when thi
 
 If the call fails, help the user connect or sign in again (see Connect), then call it again. Do not run any data capability until it succeeds.
 
-BizPeel needs a paid plan (Starter, Pro or Business). Without one, the sign-in page tells the user that MCP needs a paid plan, and no connection is made. If that happens (the user may tell you so), tell them to subscribe first, at https://bizpeel.com/pricing, and connect after that; do not keep asking them to sign in again. If a plan lapses after connecting, every data call is refused with a message that says how to restore it: pass that on and stop.
+Any BizPeel account can connect, with or without a plan. Data capabilities and skills are paid from the balance. The report library (`search_projects`, `get_project`, `get_report`, `get_report_chapter`, `get_metrics`, `get_trending`, `export_projects`) and `submit_research` need a Starter, Pro or Max plan. If a library call is refused for the plan, nothing was charged or counted: tell the user once that BizPeel's reports need a plan (https://bizpeel.com/pricing), then go on with the rest of the skill without the library and do not call it again in this run.
 
 ## Updates
 

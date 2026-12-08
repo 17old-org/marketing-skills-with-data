@@ -2,7 +2,7 @@
 name: bizpeel-competitor-analysis
 description: Analyze one competitor's search presence (its traffic, the keywords and pages that earn it, its content patterns and backlinks) against the user's site, and deliver the openings worth taking, using live data from BizPeel. Use when the user names a competitor and asks how it gets search traffic, what to learn from it, or where to beat it, as well as 竞品分析, 竞品流量 and 竞品关键词.
 metadata:
-  version: 1.0.3
+  version: 1.0.4
   bizpeel-capabilities: domain-rank-overview, ranked-keywords, serp-competitors, backlinks-summary, referring-domains, backlinks-new-lost, google-serp, keyword-overview, keyword-suggestions
 ---
 

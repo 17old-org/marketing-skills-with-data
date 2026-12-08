@@ -2,7 +2,7 @@
 name: bizpeel-competitive-landscape
 description: Map who wins search in a market (the leading sites by type, the content that works for them, the keywords each covers, their link strength) and the openings left, using live data from BizPeel (keyword demand, search competitors across a query set, live search results, site sizes, rankings and backlinks). Use when the user asks who leads a market in search, what content wins in a category, or where the gaps are for a site entering it, as well as 竞争格局, 赛道分析 and 头部玩家.
 metadata:
-  version: 1.0.3
+  version: 1.0.4
   bizpeel-capabilities: keyword-suggestions, keyword-ideas, keyword-overview, serp-competitors, google-serp, domain-rank-overview, ranked-keywords, backlinks-summary, referring-domains
 ---
 
