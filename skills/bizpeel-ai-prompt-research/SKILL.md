@@ -2,7 +2,7 @@
 name: bizpeel-ai-prompt-research
 description: Find the questions people ask AI about a market, how ChatGPT answers them, which sites the answers cite, and where the brand is missing, using AI answer data from BizPeel. Use when the user asks what people ask AI about their niche, wants prompt ideas, or wants to know where their brand is missing before choosing prompts to watch, as well as AI 提示词研究, 用户问 AI 什么 and ChatGPT 问题. Research only.
 metadata:
-  version: 1.0.3
+  version: 1.0.4
   bizpeel-capabilities: llm-mentions, chatgpt-answer
 ---
 

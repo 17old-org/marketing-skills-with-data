@@ -2,7 +2,7 @@
 name: bizpeel-seo-audit
 description: Audit a website, investigate its real search opportunities and deliver a short, data-backed report on the few changes most likely to grow organic traffic that converts, using live data from BizPeel (a site crawl, current rankings, live search results, backlinks and search demand). Use when the user asks for an SEO audit or review of a site, or when a site gets little or falling Google traffic, does not show up in search, or the user wants to know what to fix first for SEO, even if they never say "audit", as well as SEO 诊断, 网站体检 and 网站没流量.
 metadata:
-  version: 1.0.3
+  version: 1.0.4
   bizpeel-capabilities: site-audit, onpage-instant, domain-rank-overview, relevant-pages, ranked-keywords, backlinks-summary, backlinks-top-pages, google-serp, keyword-overview, keyword-suggestions
 ---
 
