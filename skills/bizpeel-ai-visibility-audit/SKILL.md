@@ -2,7 +2,7 @@
 name: bizpeel-ai-visibility-audit
 description: Audit how a brand shows up in AI answers about its market (ChatGPT, Gemini and Google's AI Mode) and deliver a short report on the few changes most likely to get it mentioned or cited, such as a third-party page to get onto, an owned page to improve, or an access problem to fix, using live AI answers and data from BizPeel. Use when the user asks for an AI visibility audit, a GEO or AEO audit, why AI recommends competitors instead of them, or how to show up in AI answers, as well as AI 曝光诊断, AI 搜索推荐 and ChatGPT 推荐.
 metadata:
-  version: 1.0.4
+  version: 1.0.5
   bizpeel-capabilities: llm-mentions, chatgpt-answer, gemini-answer, google-ai-mode, google-serp, ranked-keywords, backlinks-summary
 ---
 

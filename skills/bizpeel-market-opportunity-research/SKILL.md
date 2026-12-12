@@ -2,7 +2,7 @@
 name: bizpeel-market-opportunity-research
 description: Research and compare niche product opportunities when a founder has no fixed idea (open or domain-scoped), or validate one existing buyer, offer and price, using live market data (search demand, trends, Google SERP, organic traffic sizing, Meta/Google ad libraries, Reddit, Hacker News, G2, Capterra, Trustpilot, Product Hunt and app stores) plus BizPeel's business report library (revenue rankings, marketing maps, growth plays, timelines and takeaways) as operating benchmarks. Use for “what should I build?”, underserved markets, startup idea validation, 细分市场挖掘, 市场调研 and 需求验证. Produces a cited market research report that either ranks a shortlist and tests the #1 against its closest paying competitors, or gives a clear verdict on the original proposal, with one decisive test before building.
 metadata:
-  version: 1.13.4
+  version: 1.13.5
   bizpeel-capabilities: keyword-suggestions, keyword-overview, google-trends, google-serp, domain-rank-overview, meta-ads, google-ads, reddit-search, reddit-comments, hackernews-search, g2-reviews, capterra-reviews, trustpilot-reviews, producthunt-product, app-store-reviews, google-play-reviews
 ---
 
