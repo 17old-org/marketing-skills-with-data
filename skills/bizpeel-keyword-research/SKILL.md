@@ -2,7 +2,7 @@
 name: bizpeel-keyword-research
 description: Find the keywords a website should target and the pages to build first, using live search data from BizPeel (monthly searches, difficulty, intent, CPC, current rankings and search results). Use when the user asks what to write about, which keywords to go after, or how to get search traffic for a site, product or topic, as well as 关键词规划, 选词 and 内容规划.
 metadata:
-  version: 1.0.4
+  version: 1.0.5
   bizpeel-capabilities: keyword-suggestions, keyword-ideas, related-keywords, keyword-overview, ranked-keywords, google-serp
 ---
 

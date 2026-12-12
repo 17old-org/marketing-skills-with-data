@@ -2,7 +2,7 @@
 name: bizpeel-keyword-clustering
 description: Group keywords by search intent and map each group to the existing page or the new page that should target it, using live data from BizPeel (keyword demand and difficulty, a site's current rankings by page, and live search results). Use when the user asks to cluster or group keywords, map keywords to pages, plan which pages to build or update, or find pages competing for the same search, as well as 关键词分组, 关键词聚类 and 页面规划.
 metadata:
-  version: 1.0.4
+  version: 1.0.5
   bizpeel-capabilities: ranked-keywords, keyword-suggestions, keyword-ideas, related-keywords, keyword-overview, google-serp
 ---
 
