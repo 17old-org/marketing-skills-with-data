@@ -2,7 +2,7 @@
 name: bizpeel-competitor-ads
 description: Study a competitor's ads on Meta (Facebook, Instagram), Google and YouTube, and LinkedIn, and tell the user what ads to run for their own product, which of the competitor's ads run longest and why they work, where its ads are weak (including what they promise that its pricing does not deliver), what the searches to buy cost and whether the user's price can pay for them, how to run the first round, and what to watch out for, using live ad library data from BizPeel. Checks back later and reports only what changed. Use when the user asks what ads a competitor runs, which of their ads are winning, for an ad teardown, to "steal" or learn from a competitor's best ads, for ad ideas based on a competitor, how to advertise against one, or what changed in a competitor's ads since last time, as well as 竞品广告, 竞品广告借鉴, 广告拆解, 对手在投什么广告, 竞品素材, 该投什么广告 and 对手广告有什么变化.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   bizpeel-capabilities: meta-ads, meta-ad-transcript, google-ads, ppc-ad-history, linkedin-ads, keyword-overview, ppc-competitors
 ---
 

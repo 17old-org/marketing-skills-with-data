@@ -19,9 +19,9 @@ Any BizPeel account can connect, with or without a plan. Data capabilities and s
 
 ## Updates
 
-Follow this skill as it is in this folder, with any changes the user made to it. Right after `get_account`, if the BizPeel tools include `search_skills`, call it with this skill's id (the `name` at the top of its SKILL.md) and compare the `version` it gives for this skill with the `version` in the metadata at the top of this SKILL.md. Do not mention this check while you work or in progress notes; its only trace is the one line below, and only when the versions differ.
+Follow this skill as it is in this folder, with any changes the user made to it. Right after `get_account`, if the BizPeel tools include `search_skills`, call it with this skill's id (the `name` at the top of its SKILL.md) and compare the `version` it gives for this skill with the `version` in the metadata at the top of this SKILL.md. This is a routine check: its one place in what you write is the line below, and only when the versions differ.
 
-- When they differ, end the report with one line: a newer version of this skill is out, the `update` command `search_skills` gives, and that updating replaces any changes made to this copy. Do not stop or ask about it.
+- When they differ, end the report with one line: a newer version of this skill is out, the `update` command `search_skills` gives, and that updating replaces any changes made to this copy. The line is a note for the user, not a question: finish the report as usual.
 - When they match, or `search_skills` is not there, say nothing about versions at all: no "up to date", no "same as BizPeel's version", no "version checked".
 
 ## The website
