@@ -2,7 +2,7 @@
 name: bizpeel-ai-visibility-audit
 description: Find out how often ChatGPT, Gemini and Google's AI Mode name or cite a brand when people ask about its market, and write a short report on the handful of changes that would most help it get named or cited, for example a third-party page to get listed on, a page of its own to improve, or an access barrier to clear, using live AI answers and data from BizPeel. Use it for an AI visibility, GEO or AEO audit, when the user asks why AI tools recommend competitors and not them, or how to get into AI answers, as well as AI 曝光诊断, AI 搜索推荐 and ChatGPT 推荐.
 metadata:
-  version: 1.0.9
+  version: 1.0.10
   bizpeel-capabilities: llm-mentions, chatgpt-answer, gemini-answer, google-ai-mode, google-serp, ranked-keywords, backlinks-summary
 ---
 
@@ -28,7 +28,7 @@ Before the first paid call, price the run at once with `estimate_capabilities`:
 - for each of about twelve prompts: `chatgpt-answer`, `gemini-answer` and `google-ai-mode`;
 - two `google-serp` checks with `reads: 3`, for the searches ChatGPT ran behind the leading gaps.
 
-Which prompts and searches you will use is not known yet. Price with stand-ins: the topic keywords for the prompts and the checks; the price of these calls does not depend on the text. Stand-ins are for pricing only: the checks themselves use the exact searches ChatGPT ran. Add `ranked-keywords` or `backlinks-summary` only if you expect to use them. Do not add retries to the estimate; if it still has more than 50 calls, split it into two estimates. Tell the user the expected cost and the most it will hold, then start. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
+Which prompts and searches you will use is not known yet. Price with stand-ins: the topic keywords for the prompts and the checks; the price of these calls does not depend on the text. Stand-ins are for pricing only: the checks themselves use the exact searches ChatGPT ran. Add `ranked-keywords` or `backlinks-summary` only if you expect to use them. Do not add retries to the estimate; if it still has more than 50 calls, split it into two estimates. Tell the user the expected cost and the most it will hold. When the expected cost is up to 50 cents, start right away; when it is over 50 cents, ask, and start once they agree. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
 
 ## The data
 

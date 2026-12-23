@@ -2,7 +2,7 @@
 name: bizpeel-seo-audit
 description: Check a website's SEO and report the one to three changes most worth making for search traffic that turns into customers, using live data from BizPeel (a site crawl, current rankings, live search results, backlinks and search demand). Use when the user wants a site's SEO audited or reviewed, or when a site gets little or falling Google traffic, does not show up in search, or the user wants to know what to fix first for SEO, even if they never say "audit", as well as SEO 诊断, 网站体检 and 网站没流量.
 metadata:
-  version: 1.0.9
+  version: 1.0.10
   bizpeel-capabilities: site-audit, onpage-instant, domain-rank-overview, relevant-pages, ranked-keywords, backlinks-summary, backlinks-top-pages, google-serp, keyword-overview, keyword-suggestions
 ---
 
@@ -32,7 +32,7 @@ Before the first paid call, price the run at once with `estimate_capabilities`:
 - one `keyword-overview` and up to three `keyword-suggestions` (`limit: 100`), in case unmet demand (searches no page answers yet) could change the decision;
 - a few `onpage-instant` checks, for pages you might name that the crawl does not reach.
 
-Tell the user the expected cost and the most it will hold, then start. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
+Tell the user the expected cost and the most it will hold. When the expected cost is up to 50 cents, start right away; when it is over 50 cents, ask, and start once they agree. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
 
 ## The data
 

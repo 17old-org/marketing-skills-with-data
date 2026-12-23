@@ -2,7 +2,7 @@
 name: bizpeel-keyword-clustering
 description: Group keywords by search intent and map each group to the existing page or the new page that should target it, using live data from BizPeel (keyword demand and difficulty, a site's current rankings by page, and live search results). Use when the user asks to cluster or group keywords, map keywords to pages, plan which pages to build or update, or find pages competing for the same search, as well as 关键词分组, 关键词聚类 and 页面规划.
 metadata:
-  version: 1.0.8
+  version: 1.0.9
   bizpeel-capabilities: ranked-keywords, keyword-suggestions, keyword-ideas, related-keywords, keyword-overview, google-serp
 ---
 
@@ -28,7 +28,7 @@ Before the first paid call, price the run at once with `estimate_capabilities`:
 - one `keyword-overview` for the numbers discovery does not give: the seeds themselves and their close forms (a seed `invoice` does not return `invoicing`), core terms discovery missed, the main term of each kind of page in the sitemap that serves the business (not careers, news or directory pages), the head wordings of each concept or explainer page (X, X meaning, X vs Y, X format), and the list the user brought. It is priced by the number of keywords: price it with about as many as you expect (up to 700);
 - `google-serp` checks with `reads: 3` (the default depth of ten is enough): at most fifteen, only where the target page is in doubt, in this order: the primary keyword of each cluster that two or more of the site's pages could take, that may share a page with another cluster, or whose kind of page is unclear; then the pairs whose placement would change the map; then the keywords you may set aside that have over 1,000 monthly searches and that the site ranks for in the top 20. Within each step, check the larger keyword first, and check a template cluster at least once (its largest keyword whose kind of page is unclear). A cluster with one page of the right kind on the site is not checked and is marked "not checked live". Check one of a set of close variants, and none for other brands or reverse-direction terms. Which keywords you will check is not known yet, so use the seed phrases in their place: the price of a check does not depend on the keyword.
 
-Tell the user the expected cost and the most it will hold, then start. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
+Tell the user the expected cost and the most it will hold. When the expected cost is up to 50 cents, start right away; when it is over 50 cents, ask, and start once they agree. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
 
 ## The data
 

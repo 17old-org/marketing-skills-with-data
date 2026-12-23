@@ -84,7 +84,7 @@ You need a BizPeel account with some balance (running the skills needs no plan: 
 
 ## Cost
 
-The skills are free to install. The data a run uses comes out of your BizPeel balance; the tables above show what a typical run costs. Before it starts, your agent tells you the expected cost and the most it will hold. Failed calls are not charged. [Billing & limits →](https://bizpeel.com/docs/billing)
+The skills are free to install. The data a run uses comes out of your BizPeel balance; the tables above show what a typical run costs. Before it starts, your agent tells you the expected cost and the most it will hold, and asks you first when it expects to spend over $0.50. Failed calls are not charged. [Billing & limits →](https://bizpeel.com/docs/billing)
 
 ## Updates
 

@@ -40,7 +40,7 @@ A call that fails without a charge is usually a passing outage at the supplier: 
 
 ## Spending
 
-- Before the first paid call, price every call the run may need with `estimate_capabilities`, the optional ones too (a call not made costs nothing). Tell the user the expected cost and the most it will hold from the balance, then start: do not wait for an OK. Stop and ask only if what the run has been charged would pass twice the expected cost. If it does not fit, do what its `next` says. Report a run's cost as the sum of what its calls charged. The balance also moves with the user's other runs and holds that are not yet settled, so never read a billing problem into a change in it.
+- Before the first paid call, price every call the run may need with `estimate_capabilities`, the optional ones too (a call not made costs nothing). Tell the user the expected cost and the most it will hold from the balance. When the expected cost is up to 50 cents, start right away. When it is over 50 cents, ask, and wait for their answer before the first paid call, unless they have already agreed to this cost or said any price is fine; once they agree, run it all without asking again. Ask again only if what the run has been charged would pass twice the expected cost. If it does not fit, do what its `next` says. Report a run's cost as the sum of what its calls charged. The balance also moves with the user's other runs and holds that are not yet settled, so never read a billing problem into a change in it.
 - For everything else about spending (calls the estimate left out, retries, slow calls that come back running, refusals, choosing the cheapest capability), follow BizPeel's connection instructions and tool descriptions.
 
 ## Data

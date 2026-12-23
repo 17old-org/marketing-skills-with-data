@@ -84,7 +84,7 @@
 
 ## 花费
 
-Skill 免费安装，跑的时候用到的数据从你的 BizPeel 余额扣，一次大约多少钱见上面的表格。开跑前 Agent 先告诉你预计花费和最多冻结多少。调用失败不扣费。[计费与限额 →](https://bizpeel.com/zh/docs/billing)
+Skill 免费安装，跑的时候用到的数据从你的 BizPeel 余额扣，一次大约多少钱见上面的表格。开跑前 Agent 先告诉你预计花费和最多冻结多少，预计超过 $0.50 会先问你。调用失败不扣费。[计费与限额 →](https://bizpeel.com/zh/docs/billing)
 
 ## 更新
 
