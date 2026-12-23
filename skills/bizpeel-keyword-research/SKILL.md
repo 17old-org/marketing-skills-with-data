@@ -2,7 +2,7 @@
 name: bizpeel-keyword-research
 description: Find the keywords a website should target and the pages to build first, using live search data from BizPeel (monthly searches, difficulty, intent, CPC, current rankings and search results). Use when the user asks what to write about, which keywords to go after, or how to get search traffic for a site, product or topic, as well as 关键词规划, 选词 and 内容规划.
 metadata:
-  version: 1.0.8
+  version: 1.0.9
   bizpeel-capabilities: keyword-suggestions, keyword-ideas, related-keywords, keyword-overview, ranked-keywords, google-serp
 ---
 
@@ -29,7 +29,7 @@ Before the first paid call, price the whole run at once with `estimate_capabilit
 - one `keyword-overview` call only if the user brought a fixed list of keywords, and one `ranked-keywords` call only if the user wants openings from a domain's current rankings;
 - the search-result checks you plan (about six, each with `reads: 3`). Which keywords you will check is not known yet, so use the seed phrases in their place: the price of a check does not depend on the keyword.
 
-Tell the user the expected cost and the most it will hold, then start. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
+Tell the user the expected cost and the most it will hold. When the expected cost is up to 50 cents, start right away; when it is over 50 cents, ask, and start once they agree. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
 
 ## Steps
 

@@ -2,7 +2,7 @@
 name: bizpeel-ai-prompt-research
 description: Learn what people ask ChatGPT about a market, what it answers, which sites those answers cite, and where the brand is left out, using AI answer data from BizPeel. Use it when the user wants to know what people ask AI in their niche, needs prompt ideas, or wants to see where the brand is absent before picking prompts to watch, as well as AI 提示词研究, 用户问 AI 什么 and ChatGPT 问题. Research only.
 metadata:
-  version: 1.0.9
+  version: 1.0.10
   bizpeel-capabilities: llm-mentions, chatgpt-answer
 ---
 
@@ -26,7 +26,7 @@ Before the first paid call, price the run at once with `estimate_capabilities`:
 - `llm-mentions` for two or three head terms and one backup for a replacement, four calls at most (`platform: chat_gpt`), every term with `match_in: question_or_answer`: the product noun at `limit: 100`, the other terms and the backup at `limit: 50`;
 - two or three `chatgpt-answer` spot checks of today's answer for the top gaps.
 
-Use the head terms you expect, and their own words as stand-ins for the spot checks: the price does not depend on the text. Tell the user the expected cost and the most it will hold, then start. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
+Use the head terms you expect, and their own words as stand-ins for the spot checks: the price does not depend on the text. Tell the user the expected cost and the most it will hold. When the expected cost is up to 50 cents, start right away; when it is over 50 cents, ask, and start once they agree. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
 
 ## The data
 

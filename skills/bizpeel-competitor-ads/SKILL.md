@@ -2,7 +2,7 @@
 name: bizpeel-competitor-ads
 description: Study a competitor's ads on Meta (Facebook, Instagram), Google and YouTube, and LinkedIn, and tell the user what ads to run for their own product, which of the competitor's ads run longest and why they work, where its ads are weak (including what they promise that its pricing does not deliver), what the searches to buy cost and whether the user's price can pay for them, how to run the first round, and what to watch out for, using live ad library data from BizPeel. Checks back later and reports only what changed. Use when the user asks what ads a competitor runs, which of their ads are winning, for an ad teardown, to "steal" or learn from a competitor's best ads, for ad ideas based on a competitor, how to advertise against one, or what changed in a competitor's ads since last time, as well as 竞品广告, 竞品广告借鉴, 广告拆解, 对手在投什么广告, 竞品素材, 该投什么广告 and 对手广告有什么变化.
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   bizpeel-capabilities: meta-ads, meta-ad-transcript, google-ads, ppc-ad-history, linkedin-ads, keyword-overview, ppc-competitors
 ---
 
@@ -43,7 +43,7 @@ Price the whole run with one `estimate_capabilities` call:
 - `keyword-overview`: one call with up to 20 searches (price it with 20 placeholder words);
 - `linkedin-ads`: one call, only when the competitor sells to companies (team or company plans, "book a demo", sales contact).
 
-Tell the user the expected cost and the most it will hold, then start.
+Tell the user the expected cost and the most it will hold. When the expected cost is up to 50 cents, start right away; when it is over 50 cents, ask, and start once they agree.
 
 ## The data
 
@@ -147,7 +147,7 @@ Open with the title, one line with the country, the date and the cost, then a tw
 
 When a snapshot of this competitor from an earlier day is in the working folder and the user asks what changed, or asks for a weekly check, do not redo the report.
 
-1. **Price and pull less.** `meta-ads` as many pages as the snapshot was built from (up to six), so both sides count the same ads, `google-ads` **now** only, `linkedin-ads` only when the snapshot has LinkedIn, and up to three `meta-ad-transcript` for the new video creatives with the most versions. Read the pricing page again. Price these with `estimate_capabilities`, tell the user, then start.
+1. **Price and pull less.** `meta-ads` as many pages as the snapshot was built from (up to six), so both sides count the same ads, `google-ads` **now** only, `linkedin-ads` only when the snapshot has LinkedIn, and up to three `meta-ad-transcript` for the new video creatives with the most versions. Read the pricing page again. Price these with `estimate_capabilities` and tell the user; over 50 cents expected, ask before you start.
 2. **Compare.** Build the fact sheet the same way, then have the script compare it with the latest snapshot and print the differences: live ads per channel; new creatives and their versions; long runners missing (Meta creatives that were 60 days or more, Google long runners); new Google tests by format; offers new, gone, or with a deeper discount; plans and prices that changed. A missing long runner is stopped only on evidence: a Google ad whose own `last_shown` in this check is more than 3 days ago, a Meta creative in the EU's stopped ads, or a Meta creative absent when both this check and the snapshot read the whole account. Any other missing one was not found this time: never call it stopped. Save a new snapshot.
 3. **Your ads first.** For each of the user's three ads, check whether the fact its weakness rests on still holds. When it no longer does ("their new ad names the Team plan's price"), say which ad it hits and what to do: change a line (write it) or drop the ad.
 4. **Write** `<competitor>-changes-<date>.md` in the user's language, under 400 Chinese characters or 250 words: the title with both dates; **your ads**, one bullet per ad; then only the groups that changed, in this order, each change one bullet with its link and date: offers and prices, new creatives with the most versions (quote the hook), long runners stopped, each with its evidence (one they kept for months and then stopped is news), and in one line those not found this time; new tests. Nothing changed: say so in one line, with the dates compared.

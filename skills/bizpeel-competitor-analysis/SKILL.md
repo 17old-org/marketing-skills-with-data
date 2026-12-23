@@ -2,7 +2,7 @@
 name: bizpeel-competitor-analysis
 description: Analyze one competitor's search presence (its traffic, the keywords and pages that earn it, its content patterns and backlinks) against the user's site, and deliver the openings worth taking, using live data from BizPeel. Use when the user names a competitor and asks how it gets search traffic, what to learn from it, or where to beat it, as well as 竞品分析, 竞品流量 and 竞品关键词.
 metadata:
-  version: 1.0.8
+  version: 1.0.9
   bizpeel-capabilities: domain-rank-overview, ranked-keywords, serp-competitors, backlinks-summary, referring-domains, backlinks-new-lost, google-serp, keyword-overview, keyword-suggestions
 ---
 
@@ -33,7 +33,7 @@ Price these, and the optional `keyword-suggestions` and `page` calls too (a pric
 
 Which keywords and pages you will use is not known yet. Price with stand-ins: the competitor's name for each `google-serp` check, its homepage for each `page`, and about twenty likely category phrases for `serp-competitors` and thirty for `keyword-overview`. The price of these calls does not depend on which keywords or pages they are.
 
-Tell the user the expected cost and the most it will hold, then start. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
+Tell the user the expected cost and the most it will hold. When the expected cost is up to 50 cents, start right away; when it is over 50 cents, ask, and start once they agree. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
 
 ## The data
 

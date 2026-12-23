@@ -2,7 +2,7 @@
 name: bizpeel-customer-research
 description: Find out what customers really think, struggle with and say, in their own words, from research the user already has (interviews, surveys, support tickets, reviews) or from public reviews and community threads gathered with BizPeel data (Reddit, Hacker News, G2, Capterra, Trustpilot, app stores, YouTube, X). Use when the user wants voice-of-customer research, wants to know what users complain about, love or switch from, asks what customer quotes or feedback really mean and what is safe to conclude, wants evidence-based personas or a jobs-to-be-done map, or wants to plan interviews and surveys, as well as 用户原话挖掘, 用户痛点, 用户评价 and 用户研究. Research only; writing copy from it is a separate job.
 metadata:
-  version: 1.0.9
+  version: 1.0.10
   bizpeel-capabilities: reddit-search, reddit-comments, hackernews-search, hackernews-comments, g2-reviews, capterra-reviews, trustpilot-reviews, app-store-reviews, google-play-reviews, youtube-search, youtube-comments, x-search, x-replies, google-serp
 ---
 
@@ -50,7 +50,7 @@ For public research, price the run at once with `estimate_capabilities` before t
 
 Free sources come on top: the product's and competitors' Product Hunt pages, independent reviews and comparison posts, Apple's public review feed for apps, and, for open-source or developer products, the public issue tracker (see "The data").
 
-The search text does not change the price, so price with the product's own name in place of queries you have not chosen yet. Tell the user the expected cost and the most it will hold, then start. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
+The search text does not change the price, so price with the product's own name in place of queries you have not chosen yet. Tell the user the expected cost and the most it will hold. When the expected cost is up to 50 cents, start right away; when it is over 50 cents, ask, and start once they agree. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
 
 ## The data
 

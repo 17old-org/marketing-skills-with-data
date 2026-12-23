@@ -2,7 +2,7 @@
 name: bizpeel-competitive-landscape
 description: Map who wins search in a market (the leading sites by type, the content that works for them, the keywords each covers, their link strength) and the openings left, using live data from BizPeel (keyword demand, search competitors across a query set, live search results, site sizes, rankings and backlinks). Use when the user asks who leads a market in search, what content wins in a category, or where the gaps are for a site entering it, as well as 竞争格局, 赛道分析 and 头部玩家.
 metadata:
-  version: 1.0.8
+  version: 1.0.9
   bizpeel-capabilities: keyword-suggestions, keyword-ideas, keyword-overview, serp-competitors, google-serp, domain-rank-overview, ranked-keywords, backlinks-summary, referring-domains
 ---
 
@@ -33,7 +33,7 @@ Before the first paid call, price the run at once with `estimate_capabilities`:
 
 Which keywords and sites you will use is not known yet. Price with stand-ins: the seed phrases for each `google-serp` check, the user's site (or a likely leader) for each site call, and about thirty likely queries for `serp-competitors` and `keyword-overview`. The price of these calls does not depend on which keywords or sites they are. One estimate takes up to 50 calls: price a larger plan in two estimates and add them up.
 
-Tell the user the expected cost and the most it will hold, then start. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
+Tell the user the expected cost and the most it will hold. When the expected cost is up to 50 cents, start right away; when it is over 50 cents, ask, and start once they agree. If it does not fit the balance or today's spending cap, do what the tool's `next` says and do not start. If a paid call is refused partway because the balance or today's spending cap has run out, make no more paid calls: tell the user what is done, what is still missing and the amount the refusal names, and carry on from there once they top up; do not start over.
 
 ## The data
 
