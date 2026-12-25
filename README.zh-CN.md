@@ -49,7 +49,7 @@
 
 | Skill | 能做什么 | 一次大约多少钱 |
 |---|---|---|
-| [AI 曝光诊断](https://bizpeel.com/zh/docs/skills/ai-visibility-audit)<br>[`bizpeel-ai-visibility-audit`](skills/bizpeel-ai-visibility-audit/SKILL.md) | 给它一个产品，它去问 ChatGPT、Gemini 和 Google AI 推荐同类产品时提不提它，再告诉你先做哪几件事最可能被提到。 | 约 $0.15 / 次 |
+| [AI 曝光诊断](https://bizpeel.com/zh/docs/skills/ai-visibility-audit)<br>[`bizpeel-ai-visibility-audit`](skills/bizpeel-ai-visibility-audit/SKILL.md) | 给它一个产品，它去问 ChatGPT、Gemini 和 Google AI 推荐同类产品时提不提它，再告诉你先做哪几件事最可能被提到。 | 约 $0.31 / 次 |
 | [AI 提示词研究](https://bizpeel.com/zh/docs/skills/ai-prompt-research)<br>[`bizpeel-ai-prompt-research`](skills/bizpeel-ai-prompt-research/SKILL.md) | 给它一个产品，它找出人们会问 AI 的同类问题，看回答引用了哪些网站、提没提这个产品。 | 约 $0.45 / 次 |
 
 ### 广告
@@ -58,13 +58,19 @@
 |---|---|---|
 | [竞品广告借鉴](https://bizpeel.com/zh/docs/skills/competitor-ads)<br>[`bizpeel-competitor-ads`](skills/bizpeel-competitor-ads/SKILL.md) | 给它一个竞品网站和你的产品，它查清对手在 Meta、Google、LinkedIn 投了哪些广告、哪几条投得最久、强在哪、广告的短板在哪（包括广告承诺了、定价页却做不到的地方），再给你三条能直接投的广告、搜索词的价格和投放时要注意的地方。过段时间再跑一次，只告诉你变了什么。 | 约 $0.23 / 次 |
 
+### 社交媒体
+
+| Skill | 能做什么 | 一次大约多少钱 |
+|---|---|---|
+| [低粉爆款选题](https://bizpeel.com/zh/tools/skills/viral-post-ideas)<br>[`bizpeel-viral-post-ideas`](skills/bizpeel-viral-post-ideas/SKILL.md) | 给它一个领域，或者你的账号、产品，它找出粉丝很少却火了的帖子，告诉你现在发什么更容易火、这些帖子是怎么做的，再挑好原帖给你照着做。看中哪条，再让它写成完整文案或做成图。 | 约 $0.50 / 次 |
+
 每个 Skill 的示例提问和使用指南见 [BizPeel Skill 文档](https://bizpeel.com/zh/docs/skills)。
 
 ## 开始使用
 
 你需要一个有余额的 BizPeel 账号（跑 Skill 不用订阅，见[计费与限额](https://bizpeel.com/zh/docs/billing)），以及支持 Agent Skills 和远程 MCP 服务的 Agent，比如 Claude Code、Codex、Cursor。
 
-1. **安装 Skill。** 一次装全部 10 个：
+1. **安装 Skill。** 一次装全部 11 个：
 
    ```bash
    npx skills@latest add 17old-org/marketing-skills-with-data --skill "*" -g -y

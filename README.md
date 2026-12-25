@@ -49,7 +49,7 @@ The full report also covers why each keyword was picked and what Google shows fo
 
 | Skill | What it does | Typical cost |
 |---|---|---|
-| [AI Visibility Audit](https://bizpeel.com/docs/skills/ai-visibility-audit)<br>[`bizpeel-ai-visibility-audit`](skills/bizpeel-ai-visibility-audit/SKILL.md) | Give it a product. It asks ChatGPT, Gemini and Google AI to recommend products like it, sees whether they name it, and tells you what to do first to get named. | About $0.15 a run |
+| [AI Visibility Audit](https://bizpeel.com/docs/skills/ai-visibility-audit)<br>[`bizpeel-ai-visibility-audit`](skills/bizpeel-ai-visibility-audit/SKILL.md) | Give it a product. It asks ChatGPT, Gemini and Google AI to recommend products like it, sees whether they name it, and tells you what to do first to get named. | About $0.31 a run |
 | [AI Prompt Research](https://bizpeel.com/docs/skills/ai-prompt-research)<br>[`bizpeel-ai-prompt-research`](skills/bizpeel-ai-prompt-research/SKILL.md) | Give it a product. It finds the questions people ask AI about products like it, which sites the answers cite and whether they name this product. | About $0.45 a run |
 
 ### Ads
@@ -58,13 +58,19 @@ The full report also covers why each keyword was picked and what Google shows fo
 |---|---|---|
 | [Competitor Ad Playbook](https://bizpeel.com/docs/skills/competitor-ads)<br>[`bizpeel-competitor-ads`](skills/bizpeel-competitor-ads/SKILL.md) | Give it a competitor's website and your product. It finds what the competitor runs on Meta, Google and LinkedIn, which ads they keep running and why those work, and where their ads are weak (down to what they promise that their pricing does not deliver), then writes three ads you can run with what the searches cost and what to watch out for. Run it again later for only what changed. | About $0.23 a run |
 
+### Social media
+
+| Skill | What it does | Typical cost |
+|---|---|---|
+| [Viral Post Ideas](https://bizpeel.com/tools/skills/viral-post-ideas)<br>[`bizpeel-viral-post-ideas`](skills/bizpeel-viral-post-ideas/SKILL.md) | Give it a topic, your account or your product. It finds posts that took off without a big following, shows which kinds work now and how they are made, and gives you one of each to model yours on. Pick one, and it writes yours in full or makes the pictures. | About $0.50 a run |
+
 Example prompts and a guide for each skill are on the [BizPeel Skills docs](https://bizpeel.com/docs/skills).
 
 ## Get started
 
 You need a BizPeel account with some balance (running the skills needs no plan: see [Billing & limits](https://bizpeel.com/docs/billing)) and an agent that supports Agent Skills and remote MCP servers, such as Claude Code, Codex or Cursor.
 
-1. **Install the skills.** All ten at once:
+1. **Install the skills.** All eleven at once:
 
    ```bash
    npx skills@latest add 17old-org/marketing-skills-with-data --skill "*" -g -y
