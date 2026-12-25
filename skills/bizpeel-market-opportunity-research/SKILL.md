@@ -2,7 +2,7 @@
 name: bizpeel-market-opportunity-research
 description: Research and compare niche product opportunities when a founder has no fixed idea (open or domain-scoped), or validate one existing buyer, offer and price, using live market data (search demand, trends, Google SERP, organic traffic sizing, Meta/Google ad libraries, Reddit, Hacker News, G2, Capterra, Trustpilot, Product Hunt and app stores) plus BizPeel's business report library (revenue rankings, marketing maps, growth plays, timelines and takeaways) as operating benchmarks. Use for “what should I build?”, underserved markets, startup idea validation, 细分市场挖掘, 市场调研 and 需求验证. Produces a cited market research report that either ranks a shortlist and tests the #1 against its closest paying competitors, or gives a clear verdict on the original proposal, with one decisive test before building.
 metadata:
-  version: 1.13.9
+  version: 1.13.10
   bizpeel-capabilities: keyword-suggestions, keyword-overview, google-trends, google-serp, domain-rank-overview, meta-ads, google-ads, reddit-search, reddit-comments, hackernews-search, g2-reviews, capterra-reviews, trustpilot-reviews, producthunt-product, app-store-reviews, google-play-reviews
 ---
 
@@ -115,7 +115,7 @@ Build the appendix **while you collect**, not at the end. Every fact you might u
 
 Write in the user's language (keep returned keywords, product names, quotes and titles verbatim). Title with the decision and buyer/market, with date, market, the founder's constraints and the assumptions you made immediately below. Write the main body last and place it first.
 
-Write anything the founder will send to buyers (an opening line, an offer, a subject line) in the buyers' language (English for US buyers), even when the report is in another language. Never mention this skill, its rules or its steps in the report ("as the skill requires").
+Write anything the founder will send to buyers (an opening line, an offer, a subject line) in the buyers' language (English for US buyers), even when the report is in another language. Every reason in the main body is evidence from this market ("cut: both close competitors already cover it [C2]"). Appendix F tells the reader how the report was made: with this skill, which calls it ran and what they cost.
 
 **Part 1 — Main body** is short and dense: plain founder language, no internal jargon (`MCP read`, `revenueStale`, `close-variant`, rating rubric words beyond the one rating line), tables of 3–5 columns with short cells, each number and quote with its evidence-log ID (`[B2]`). Do not repeat a caveat or a number across sections. **Part 2 — Evidence appendix** holds the tables, quotes, pricing pages and the method. A section of either part with nothing behind it is one line saying what is missing.
 
@@ -161,7 +161,7 @@ Write the full report to a file first. Then review it with fresh eyes before tel
 5. **Demand and contrary evidence**: demand numbers are the target buyer's own searches; falling trends, reach limits and buyers who reject the idea or already pay a competitor are in Part 1.
 6. **The test**: it can start this week (or says why not); its start, deadline, duration, threshold and hours agree with each other and with the founder's time; every possible result maps to one action; the offer promises only what can be delivered by hand; it tests the original offer (Validate); the channel's rules are checked; anything technically uncertain is checked before money is taken.
 7. **Swap test**: every sentence in Part 1 that would still be true in another market.
-8. **Language**: anything written for buyers is in the buyers' language; the report does not mention this skill or its rules.
+8. **Language and reasons**: anything written for buyers is in the buyers' language; every reason in Part 1 is evidence from this market; Appendix F says how the report was made.
 
 ## Rules
 
